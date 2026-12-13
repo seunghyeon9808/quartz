@@ -35,12 +35,11 @@ flowchart LR
 
 ## 0. AI, 머신러닝, 딥러닝의 관계 (Overview)
 - **인공지능 (Artificial Intelligence, AI):** 지능적 행동을 시뮬레이션하는 시스템을 구축하는 분야로, 논리(logic), 탐색(search), 확률적 추론(probabilistic reasoning) 등 폭넓은 접근법을 포함함.
-- **머신러닝 (Machine Learning, ML):** 관측된 데이터에 수학적 모델을 피팅(fitting)하여 의사결정을 학습하는 AI의 하위 분야. 크게 ** 지도 학습(Supervised)**, ** 비지도 학습(Unsupervised)**, ** 강화 학습(Reinforcement)**의 3가지 영역으로 나뉨.
+- **머신러닝 (Machine Learning, ML):** 관측된 데이터에 수학적 모델을 피팅(fitting)하여 의사결정을 학습하는 AI의 하위 분야. 크게 **지도 학습(Supervised)** , **비지도 학습(Unsupervised)** , **강화 학습(Reinforcement)**의 3가지 영역으로 나뉨.
 - **딥러닝 (Deep Learning):** 머신러닝 모델의 일종인 ** 심층 신경망(Deep Neural Network)**을 데이터에 피팅하는 것. 자연어 처리(번역), 컴퓨터 비전(이미지 검색), 음성 인식 등 현재 세 영역 모두에서 가장 강력하고 실용적인 성능을 냄.
-
-
 ---
-- AI의 정의로 지능적 행동을 시뮬레이션 한다고 표현함. 다른 책에서는 흉내내거나 모사한다고 하였었음. 
+1. AI에 대한 정의 : 지능적 행동을 시뮬레이션하는 시스템
+2. AI, 머신러닝, 딥러닝 개념에 대한 구분 
 ## 1.1 지도 학습 (Supervised Learning)
 입력 데이터(Input)를 출력 예측값(Output prediction)으로 매핑(mapping)하는 모델을 정의하고 학습하는 방식.
 
@@ -48,11 +47,13 @@ flowchart LR
 실세계의 입력(문장, 소리, 이미지 등)을 숫자 벡터로 인코딩하여 모델에 넣으면, 모델은 출력 벡터를 반환하고 이를 다시 실세계의 예측으로 변환함.
 - **회귀 (Regression):** 연속적인 숫자(continuous number)를 예측하는 문제.
   - *단변량 회귀:* 주택의 면적·침실 수로 '주택 가격' 1개를 예측.
-  - *다변량 회귀 (Multivariate Regression):* 분자의 화학 구조로 '녹는점'과 '끓는점' 등 2개 이상의 연속값을 예측.
+  - *[[다변량 회귀]] (Multivariate Regression):* 분자의 화학 구조로 '녹는점'과 '끓는점' 등 2개 이상의 연속값을 예측.
 - **분류 (Classification):** 입력을 특정 카테고리(범주)에 할당하는 문제로, 각 카테고리에 속할 확률을 출력.
   - *이진 분류 (Binary Classification):* 2개의 범주 중 하나로 분류 (예: 식당 리뷰의 긍정/부정 예측).
   - *다중 클래스 분류 (Multiclass Classification):* $N > 2$개의 범주 중 하나로 분류 (예: 오디오 클립의 음악 장르 분류, 이미지 속 객체 분류).
-
+---
+회귀: 연속적인 숫자를 예측하는 문제임 
+다변량 회귀 예시: 자동차 휠 공장에서 열처리 온도와 시간으로 휠의 강도와 연신율을 동시에 예측해, 두 값이 모두 규격을 만족하는 열처리 조건을 찾는 문제.
 ### ② 입력 데이터의 특성 (Inputs)
 - **정형/테이블 데이터 (Tabular Data):** 고정 길이 벡터이며 내부 구조(internal structure)가 없음. 입력 요소의 순서를 바꿔서 새로 학습해도 예측 결과가 동일함 (예: 주택 가격 예측의 특성값).
 - **가변 길이 및 순서 의존 데이터:** 텍스트와 같이 길이가 가변적이며 ** 순서(order)**가 중요함 (예: *"my wife ate the chicken"* $\neq$ *"the chicken ate my wife"*). 단어 사전(vocabulary) 인덱스 등으로 수치 인코딩이 필요함.

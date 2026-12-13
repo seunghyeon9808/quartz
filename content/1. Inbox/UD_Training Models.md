@@ -36,6 +36,8 @@ flowchart LR
 ---
 
 ## 6.1 경사 하강법 (Gradient Descent)
+추가 레퍼런스 :https://youtu.be/8861RzFOFs8?si=N4O8J1Cn8DRAb4Sx
+https://youtu.be/tkH7KgLZc0E?si=fhDaVc2p1gCdqQVy
 
 ### ① 경사 하강법의 기본 알고리즘
 초기 파라미터 $\boldsymbol{\phi} = [\phi_0, \phi_1, \dots, \phi_N]^T$를 설정한 뒤 다음 두 단계를 반복함:
