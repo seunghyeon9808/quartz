@@ -31,7 +31,17 @@ dg-publish: "true"
 - 시제 구분: 결과 본문을 현재형으로 썼다면, Discussion에서 앞선 Results를 다시 언급할 때는 과거형, 기존 선행 연구의 내용을 인용할 때는 과거완로형으로 서술 
 - 선행 연에 대한 객관적 태도: 기존 연구와의 차별점을 부각할 때 `meaningless`나 `seriously`처럼 선행 연구를 부정적으로 깎아내리는 표현은 피해야 함 
 - 쉬운 단어로 전달: 토플(TOEFL)이나 GRE에 나오는 어려운 단어보다 쉬운 단어를 사용해 깊은 과학적 내용을 차근차근 설명하는 것이 좋은 라이팅 전략임 
+
+#### 3번 레퍼런스 (실제 예시)
+[[Design complexity based flexible order dispatching for additive manufacturing production]]
+1. 수행 요약
+2. 주요 결과 요약
+3. 연구 의의 및 경영적 시사점
+4. 전략적 운영 및 의사결정 태도 논의
+5. 핵심 파라미터 설정 및 적용 방안
+6. 한계점 및 향후 연구 방향
 ## 레퍼런스 
 ---
 [1] Wordvice, link: https://wordvice.com/ko/blog/academic/research-writing-tips-editing-manuscript-discussion/
 [2]유튜브, 카이스트 박용근 교수, link: https://www.youtube.com/watch?v=c0upeZfqScE
+[3] journal paper, kim k
