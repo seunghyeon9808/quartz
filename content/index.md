@@ -8,13 +8,12 @@ dg-publish: "true"
 
 관심 분야: #industrial-engineering #product-design #generative-design #modular-design  #physical-AI #manufacturing #system #2d #3d #statistics  #machine-learning #deep-learning 
 ## 블로그 구조 (Blog Structure)
-블로그는 1) Inbox, 2) Calendar, 3) Research, 4) Study, 5) Project, 6) life 의 6개의 상위 폴더로 구성된다. 
-1. Inbox: 전체 노트 보관함  
-2. Calendar: 시간 순서대로 작성하는 노트. 2-1) Daily 노트와 2-2) Weekly 노트 폴더가 존재한다 
-3. Research: 연구 관련 활동 및 정보를을 기록하는 폴더 
-4. Study: 학습 관련 활동을 기록하는 폴더
-5. Project: 작업을 프로젝트 단위로 기록하는 폴더
-6. Life: 일상을 기록하는 폴더 
+블로그는 1) Inbox, 2) Calendar, 3) Research, 4) Study, 5) Project, 6) life 의 6개의 상위 폴더로 구성된다. 1. Inbox: 전체 노트 보관함  
+	1. Calendar: 시간 순서대로 작성하는 노트. 2-1) Daily 노트와 2-2) Weekly 노트 폴더가 존재한다 
+	2. Research: 연구 관련 활동 및 정보를을 기록하는 폴더 
+	3. Study: 학습 관련 활동을 기록하는 폴더
+	4. Project: 작업을 프로젝트 단위로 기록하는 폴더
+	5. Life: 일상을 기록하는 폴더 
 ## 인덱스 (Index)
 폴더 내부에는 여러 노트가 쌓이게 되는데, 이때 여러 노트를 분류하기 위해 폴더별 구조를 정의해 놓은 인덱스가 있다. 
 #### 인덱스 목록
