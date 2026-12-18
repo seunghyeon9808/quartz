@@ -2,13 +2,20 @@
 dg-publish: "true"
 ---
 
-
-## 연구 주제 
-- [[Scan-to-reconstruction]] (공개 X)
-## 연구
-- [[Journal]] (공개 O)
+## 1.개인연구 
+---
+####  연구 수행 내용 (🔒)
+- [[Scan-to-reconstruction]] 2026.09 ~ (진행중)
+- [[연구노트]] 
+## 2.연구 관련 정보 (📂)
+---
+#### 연구 관련 정보 
+- [[Journal 정보]] 
 	- 논문 Journal에 대한 정보 
-- [[연구노트]]  (공개 X)
-
-## Inbox
-- [[figure]] 
+#### 논문 작성 방법 
+- [[figure 그리는 법]] 
+- [[결과 제시하는 법]]
+#### 연구 도구 
+- [[클로드 스킬 ]] 
+- MiniTab 
+- jamovi 

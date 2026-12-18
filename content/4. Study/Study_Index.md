@@ -6,7 +6,9 @@ dg-publish: "true"
 화 목: [[Design]] 관련 개념 공부
 
 ## 특강 
-- [[AI-powerd workflow automation and optimization in biomedical research]]
+- #1211 [[AI-powerd workflow automation and optimization in biomedical research]] #Yale_의대 #이승주 
+- #1218 [[매래를 여는 지식 재산 연구성과를 자산으로]]  #지식재산처장 #김용선 
+
 ## 1. 전공 공부 
 ### A. 딥러닝 
 #### 1. 개념 
