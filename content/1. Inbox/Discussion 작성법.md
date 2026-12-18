@@ -40,8 +40,18 @@ dg-publish: "true"
 4. 전략적 운영 및 의사결정 태도 논의
 5. 핵심 파라미터 설정 및 적용 방안
 6. 한계점 및 향후 연구 방향
+
+#### 4번 레퍼런스 (실제 예시)
+[[A generative design framework for automated feasible design generation and decision-making in the early design process for additive manufacturing]]
+1. 수행 요약
+2. 주요 결과 요약 (설계 생성 단계)
+3. 주요 결과 및 트레이드오프 분석 (균형·제작시간 선호)
+4. 주요 결과 및 트레이드오프 분석 (서포트·기계적 응력 선호)
+5. 연구 의의 및 실무적·경영적 시사점
+6. 종합 결론 및 한계점·향후 연구 방향
 ## 레퍼런스 
 ---
 [1] Wordvice, link: https://wordvice.com/ko/blog/academic/research-writing-tips-editing-manuscript-discussion/
 [2]유튜브, 카이스트 박용근 교수, link: https://www.youtube.com/watch?v=c0upeZfqScE
 [3] journal paper, kim k
+[4] journal paper, moon j
