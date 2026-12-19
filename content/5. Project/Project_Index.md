@@ -15,7 +15,7 @@ dg-publish: "true"
 - [ ] [[데이터베이스 구축]] (🔒)
 ### C. 수행 예정 
 - [ ] [[가상 공장 (Virtual factory)]] (🔒)
-- [ ] [[Design 논문 100개 읽기 ]] (📂) 
+- [ ] [[Design 논문 읽기]] (📂) 
 
 
 ## 단기 프로젝트 (Short term)
